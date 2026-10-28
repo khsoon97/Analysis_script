@@ -1,0 +1,9 @@
+# Direct versions recorded for the authors' Python 3.13.11 environment.
+# This is not a resolved or hash-locked historical environment.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+statsmodels==0.14.6
+# Matplotlib 3.10.8 was used by the original Figure scripts; these aggregate-only
+# commands do not render Figures or require Matplotlib.

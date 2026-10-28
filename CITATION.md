@@ -1,5 +1,5 @@
 # Citation
 
-Publication citation, authors and persistent identifier will be added after author confirmation. No DOI or release identifier has been assigned to this local preparation.
+Publication citation, authors and persistent identifier will be added after author confirmation. No DOI or versioned release identifier has been assigned to this code package.
 
-Code repository: https://github.com/khsoon97/Analysis_script (private; authorized account access required).
+Code repository: https://github.com/khsoon97/Analysis_script.

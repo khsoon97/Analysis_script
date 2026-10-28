@@ -156,7 +156,7 @@
     },
     "7a\u2013d": {
       "status": "reference_or_external_input",
-      "description": "Opal analysis excluded; packages and access information only in docs/opal_packages.md."
+      "description": "Opal is excluded from this CODEX/scRNA package. A separate code-only Opal package documents its supported methods; no patient, survival, cell, or imaging data are included. See docs/opal_packages.md."
     },
     "S1a,b,d,e": {
       "status": "reference_or_external_input",
@@ -184,7 +184,7 @@
     },
     "S7a\u2013e": {
       "status": "reference_or_external_input",
-      "description": "Opal analysis excluded; packages and access information only."
+      "description": "Opal is excluded from this CODEX/scRNA package. A separate code-only Opal package documents its supported methods; no patient, survival, cell, or imaging data are included. See docs/opal_packages.md."
     },
     "TableS1": {
       "status": "reference_or_external_input",

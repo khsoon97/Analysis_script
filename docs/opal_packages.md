@@ -1,6 +1,6 @@
 # Opal software and availability
 
-Opal analysis code and data are not included in this repository. Further methodological details and code may be requested from the corresponding author, subject to the applicable sharing conditions.
+Opal methods are provided as a separate code-only package in the [opal directory](https://github.com/khsoon97/Analysis_script/tree/main/opal) of this repository. They are independent of the CODEX/scRNA reference and Figure-replay tools. This separation does not authorize data disclosure: patient-level survival or clinical records, immune-cell proportions, cell coordinates, images, and individual-level outputs remain excluded. Access to study data is managed separately by the corresponding authors under the applicable sharing conditions. The Opal README documents the supported methods, input schemas and commands; no study observations are included.
 
 The reviewed Opal analysis/plotting scripts directly import the following third-party packages:
 

@@ -12,7 +12,7 @@
 | `Final_step04B.py` | Lineage-routed subtype classification and attribution; Figures 4, S3, S4 |
 | `Final_step05.py` | Inactive historical CN/NMF upstream source, not a Figure replay step |
 | `Final_step06.py` | Saved spatial distances and functional profiles; Figures 5, S6 |
-| `Final_step07.py` | T-cell-anchored motifs; Figures 6, S6 |
+| `Final_step07.py` | Render saved T-cell-anchored motif results and apply current anchor BH families; original motif-test calculations are not included |
 | `Final_step08.py` | Saved marker-product interaction enrichment and correlations; Figures 5, S6 |
 | `Final_step09*`, `Final_step10*` | External scRNA processing source reference |
 | `Final_step11*`, `Final_step11B*`, `Final_step12*` | Fixed CODEX-derived signature validation, sign sensitivity and export; Figure S5 |
@@ -23,6 +23,31 @@ Source hashes, portable-string conversion provenance, output-helper relocations 
 The computational sources are not imported by the renderer. They contain top-level analysis code and path placeholders (`__ROIDER_ROOT__`, `__FONT_ROOT__`, `__PYTHON__`, `__TEMP_ROOT__`); running them directly is unsupported. A computational rerun requires an independently prepared workspace, audited output routes, the selected upstream datasets and pinned model/checkpoint/signature inputs. No training or original computational rerun was performed for this Figure-replay release. Relocating output helpers does not revalidate or rewrite the provenance of previously completed analysis runs.
 
 `manifests/reference_inputs.json` records known computational input boundaries, not a complete leaf-level manifest. Public source identifiers are BioImage Archive S-BIAD565 for CODEX and VRJUNV/GSE182434 for scRNA. Those public accessions do not themselves supply every processed checkpoint, selected probability cache or attribution table used by this manuscript. Fixed-signature RNA validation does not transfer fitted spatial classifier objects or run spatial rescue.
+
+## Statistical result workbook
+
+`Supplementary_Data_1.xlsx` is supplied separately. `reproduce.py` does not build
+this workbook or calculate any of its tests. The reference sources cover selected
+methods; the presence of a matching saved result does not establish a complete
+executable workflow.
+
+| Workbook sheets | Supplied method reference | Coverage boundary |
+|---|---|---|
+| 01 Marker Welch | `Final_step02.py` | Nominal one-sided marker-expression comparison after selecting the highest-mean lineage in the same data; not a model-importance test |
+| 02 Paired distance | `Final_step06.py` | Paired-distance Wilcoxon and BH; the workbook uses current tie-excluded cells |
+| 03–05 Nearest-only tests/counts | `Final_step06.py` | Fisher, omnibus chi-square and BH methods; the workbook uses 195,169 tie-excluded assigned T cells |
+| 06 Marker permutation | `Final_step08.py` | Marker-product and neighbor-count permutation results retain distinct correction families |
+| 07 Score correlations | `Final_step08.py` | Pearson and Spearman results have separate six-test BH families |
+| 08 Anchor motifs | `Final_step07.py` | Reads saved Mann–Whitney U P values and applies current six-contrast BH; original U-test computation is absent |
+| 09 Tissue sensitivity | No original test implementation in this bundle | Saved paired-tissue Wilcoxon results and their whole-table BH are supplied as results |
+| 10 Survival log-rank | Excluded from this CODEX/scRNA package; separate Opal code-only package | Data remain excluded; package scope follows `opal_packages.md` |
+
+The original motif U-test and paired-tissue Wilcoxon computations were traced in
+preserved historical sources during the local author review. They are not added
+to this publication-code bundle. Original pooled-anchor BH and current
+score-by-stratum six-contrast BH are different correction families; the workbook
+identifies the applicable family. This source inspection is not a rerun or proof
+that a historical run was bound to a particular source-file hash.
 
 ## Environment boundaries
 

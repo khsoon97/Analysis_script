@@ -1,0 +1,84 @@
+{
+  "status": "LOCAL_CANDIDATE_CODE_ONLY",
+  "scope": "Aggregate analysis/reference code; original edited Figure appearance not reproduced",
+  "original_environment": {
+    "Python": "3.13.11",
+    "NumPy": "2.2.6",
+    "pandas": "2.3.3",
+    "SciPy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "statsmodels": "0.14.6",
+    "Matplotlib": "3.10.8"
+  },
+  "sources": [
+    {
+      "basename": "survival_plotting.py",
+      "sha256": "040618348d2951fbb53c412a98243dedca4e435acf7118c35d58301dc4530b99",
+      "target_module": "survival.py",
+      "functional_mapping": "Exact-AST numerical functions and endpoint/metric/group/tick constants"
+    },
+    {
+      "basename": "render_integrated_roc.py",
+      "sha256": "a7d3b5ac195769ad6b7237e96c9a696314e1ab847192ee727c8881875b89e8e8",
+      "target_module": "analysis.py",
+      "functional_mapping": "Seven-factor OS/PFS orchestration, 24/36/60-month horizons, HLA x T grouping, within-HLA comparisons, risk records; plot calls and saved-cohort assertions omitted"
+    },
+    {
+      "basename": "refresh_distribution_cohort.py",
+      "sha256": "853de01c8e24b4a96d44b9b2b6bb1f810fa9fb1945a5e21047f428bdc7a0bc9d",
+      "target_module": "distribution.py",
+      "functional_mapping": "Original descriptive metrics and per-metric patient summary calculations; cohort builder, private denominator exceptions and clinical tables omitted"
+    },
+    {
+      "basename": "refresh_spatial.py",
+      "sha256": "9ac1441430ba1c3da865291fc2b3a32af3a48c8e89d3e38c00c67ccd4bce777e",
+      "target_module": "spatial.py",
+      "functional_mapping": "Selected-core compared_cells>0 mask, equal-core quantiles, mean, Tukey whiskers and fliers; membership reconstruction omitted"
+    },
+    {
+      "basename": "render_distance.py",
+      "sha256": "18a26e57d46295fbf0d0118a4a53df69ead27c70316b2a30672aec73f39ece78",
+      "target_module": "spatial.py",
+      "functional_mapping": "Descriptive exclusion counts; original rendering omitted"
+    },
+    {
+      "basename": "recalculate_hla.py",
+      "sha256": "cae1f27d6785ba11d87d7e0d6cbf158d88547b3cbb2abfc7b7fdea4a8acdf8b2",
+      "target_module": "hla_cutoff.py",
+      "functional_mapping": "Reflection KDE at 0 and 100, Scott multipliers 0.7/1/1.3, two-mode criterion and bounded minimization; private manifests, previous-cutoff comparison and population tests omitted"
+    }
+  ],
+  "exact_ast_functions": [
+    {
+      "name": "endpoint_arrays",
+      "ast_sha256": "f50b8e13c06976302a1a60bde78aee0d8be2349d29f4f0f3c19b3ea14a136411",
+      "source_basename": "survival_plotting.py"
+    },
+    {
+      "name": "km_coordinates",
+      "ast_sha256": "ba5ffbf75a9706a740e2b8f0f055f3922cc28d58b27a9846b5d02e5c0742d507",
+      "source_basename": "survival_plotting.py"
+    },
+    {
+      "name": "multigroup_logrank",
+      "ast_sha256": "4c3aa8606f07e0977cd4c0a5edee3beeab2eb8d646244b22e40e1cf5961daedb",
+      "source_basename": "survival_plotting.py"
+    },
+    {
+      "name": "censor_survival",
+      "ast_sha256": "7da4ddad54295e32c0b191a0ccd0def57d89551ec3f54f91cb6e8b32070919cf",
+      "source_basename": "survival_plotting.py"
+    },
+    {
+      "name": "time_dependent_roc_cutoff",
+      "ast_sha256": "f9155338d7940cbe2ec17b0ed6d82e226a31466eb8350fbd426674afda052d57",
+      "source_basename": "survival_plotting.py"
+    },
+    {
+      "name": "survival_ticks",
+      "ast_sha256": "9cf29d8b6957fd3f35e52b8e97f7d590107764820e34aa935a81fc30d0ae78d2",
+      "source_basename": "survival_plotting.py"
+    }
+  ],
+  "excluded": "All study data, images, private identifiers, cohort/membership configuration, study-specific exceptions, clinical Table S1, raw-cell nearest-distance reconstruction, later Cox analyses and local absolute source paths"
+}
