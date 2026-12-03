@@ -1,9 +1,40 @@
+# Python bytecode and virtual environments
 __pycache__/
 *.pyc
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local output and data directories
 outputs/
 data/
+private/
 source_data/
-*.h5ad
-*.pkl
+
+# Data, checkpoints, models, tables, and imaging files (all directory levels)
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+*.json
+*.gz
 *.xlsx
+*.xls
+*.h5ad
+*.h5
+*.pkl
+*.pt
+*.pth
+*.joblib
+*.mtx*
+*.npy
+*.npz
+*.tif*
+*.qptiff
 *.zip
+*.png
+*.pdf
+*.svg
+*.pptx
+*.ttf
+*.otf

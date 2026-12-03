@@ -1,4 +1,18 @@
-# Saved-table renderer only. Tested versions; no GPU or model fitting needed.
+# Core scientific Python packages (tested in Python 3.11–3.13)
 numpy==2.2.6
 pandas==2.3.3
-matplotlib==3.10.8
+scipy==1.15.3
+scikit-learn==1.7.2
+statsmodels==0.14.6
+anndata>=0.10.9
+scanpy>=1.10.0
+xgboost>=2.1.0
+joblib>=1.4.0
+tqdm>=4.66.0
+
+# GPU-accelerated packages required for canonical CODEX MLP training/inference,
+# Step 08 permutation RNG, and RAPIDS-backed workflows (install with matching CUDA 12.x index):
+torch>=2.3.0
+cupy-cuda12x>=13.0.0
+cuml-cu12>=24.10.0
+rapids-singlecell>=0.10.0
